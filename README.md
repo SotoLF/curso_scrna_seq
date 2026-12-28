@@ -37,4 +37,9 @@ https://github.com/SotoLF/curso_scrna_seq.git
 ## Cómo usar el material
 
 - **Notebooks (`.ipynb`)**: Instala las extensiones **Python** y **Jupyter** en VS Code para ejecutarlos localmente, o súbelos a [Google Colab](https://colab.research.google.com).
-- **Práctica del Módulo 2**: Descomprime `modulo_02_cellranger_anndata/practica_10x.zip` y sigue las instrucciones de `practica_10x/LEEME.md`.
+- **Práctica del Módulo 2**: Descomprime `modulo_02_cellranger_anndata/practica_10x.zip` (incluye un recorte rápido de FASTQ) y sigue `practica_10x/LEEME.md`.
+- **FASTQ completos del Módulo 2 (`pbmc_1k_v3`, 5.2 GB)**: Por su tamaño no están en el repositorio. Para descargarlos desde 10x Genomics, ejecuta:
+  ```bash
+  bash modulo_02_cellranger_anndata/descargar_fastqs.sh
+  ```
+  O descárgalos directamente desde [10x Genomics (`pbmc_1k_v3_fastqs.tar`)](https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_1k_v3/pbmc_1k_v3_fastqs.tar).
