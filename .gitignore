@@ -1,0 +1,20 @@
+# Soluciones (ocultas por ahora)
+soluciones/
+
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Carpeta descomprimida y resultados locales de la práctica
+**/practica_10x/
+**/resultados/
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
