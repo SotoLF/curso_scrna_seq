@@ -21,6 +21,7 @@ git clone https://github.com/SotoLF/curso_scrna_seq.git
 | `modulo_06_expresion_abundancia_diferencial/` | Expresión y abundancia diferencial |
 | `modulo_07_modulos_hotspot_proyecto/` | Módulos génicos con Hotspot |
 | `charla_leer_figuras_scrna/` | Material complementario: cómo leer figuras de scRNA-seq |
+| `faq/` | Preguntas frecuentes (FAQ) por clase ([Clase 1](faq/clase_01.md), [Clase 2](faq/clase_02.md)) |
 
 ## Datos del Módulo 2 (`practica_10x` y `pbmc_1k_v3_fastqs`)
 
