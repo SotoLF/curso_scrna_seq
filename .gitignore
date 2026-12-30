@@ -13,8 +13,11 @@ __pycache__/
 # Carpeta descomprimida y resultados locales de la práctica
 **/practica_10x/
 **/resultados/
+**/data/
 **/pbmc_1k_v3_fastqs.tar
 **/pbmc_1k_v3_fastqs/
+*.h5
+*.h5ad
 
 # Sistema operativo y editor
 .DS_Store
