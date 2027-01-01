@@ -12,7 +12,7 @@ git clone https://github.com/SotoLF/curso_scrna_seq.git
 
 | Carpeta | Descripción |
 | :--- | :--- |
-| `slides/` | Diapositivas de clase (`Dia01.pptx`, `Dia02.pptx`) |
+| `slides/` | Diapositivas de clase (`Dia01.pptx`, `Dia02.pptx`, `Dia03.pptx`, `Dia04.pptx`) |
 | `modulo_01_tecnologia_10x/` | Fundamentos de la tecnología 10x Genomics (3′ y Flex) |
 | `modulo_02_cellranger_anndata/` | Procesamiento de FASTQ, Cell Ranger y AnnData |
 | `modulo_03_qc_preprocesamiento/` | Control de calidad y preprocesamiento |
